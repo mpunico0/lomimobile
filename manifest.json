@@ -3,7 +3,7 @@
   "name": "lomimobile",
   "short_name": "lomi",
   "description": "2026 BDAY Web App for lomi",
-  "start_url": "/index.html",
+  "start_url": "index.html",
   "display": "fullscreen",
   "orientation": "portrait-primary",
   "background_color": "#ffffff",
