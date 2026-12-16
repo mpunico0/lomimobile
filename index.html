@@ -7,16 +7,19 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="homepage.css">
-    <link rel="manifest" href="/manifest.json">
+    <link rel="manifest" href="manifest.json" />
     <link rel="icon" href="assets/icon.ico">
     <script src="navbuttons.js" defer>
+    </script>
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
     </script>
 </head>
 <body>
     <div class="screen">
         <div class="controlcenter">
             <p id="time"></p>
-
             <ul>
             <li><img src="assets/eye.svg"></li>
             <li><img src="assets/clock.svg"></li>
@@ -30,6 +33,24 @@
 
         </div>
         <div class="screen-content">
+            <div class="app-content">
+            <div class="app-row">
+                <a class="app" href="#">
+                    <img src="assets/galley.png">
+                    <span>Albums</span>
+                </a>
+                <div class="app">
+                </div>
+                <div class="app">
+                </div>
+                <div class="app">
+                </div>
+            </div>
+
+            <div class="app-drawer">
+
+            </div>
+            </div>
         </div>
         <div class="navigation">
             <div class="navbuttongroup">
@@ -40,5 +61,6 @@
             </div>
         </div>
     </div>
+
 </body>
 </html>

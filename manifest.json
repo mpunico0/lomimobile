@@ -4,8 +4,8 @@
   "short_name": "lomi",
   "description": "2026 BDAY Web App for lomi",
   "start_url": "/index.html",
-  "scope": "/",
   "display": "fullscreen",
+  "orientation": "portrait-primary",
   "background_color": "#ffffff",
   "theme_color": "#0f172a",
   "icons": [
