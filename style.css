@@ -2,6 +2,8 @@ body {
     font-size: 62.5%;
     margin: 0;
     padding: 0;
+    display: flex;
+    background-color: black;
 }
 
 @font-face {
@@ -16,4 +18,16 @@ body {
 
 .screen {
     overflow: hidden;
+}
+
+img {
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.screen {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
 }

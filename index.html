@@ -7,12 +7,15 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="homepage.css">
-
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <script src="navbuttons.js" defer>
+    </script>
 </head>
 <body>
     <div class="screen">
         <div class="controlcenter">
-            <p id="time">12:34</p>
+            <p id="time"></p>
 
             <ul>
             <li><img src="assets/eye.svg"></li>
@@ -33,7 +36,7 @@
                <button type="button"
                ><img src="assets/square.svg"></button>
                <button type="button"><img src="assets/circle.svg"></button>
-               <button type="button"><img src="assets/triangle.svg" style="width: 83%; height: 83%;"></button>
+               <button type="button"><img src="assets/triangle.svg" id="back"></button>
             </div>
         </div>
     </div>

@@ -2,6 +2,7 @@ body {
     font-size: 62.5%;
     margin: 0;
     padding: 0;
+    justify-content: center;
 }
 
 @font-face {
@@ -15,12 +16,13 @@ body {
 }
 
 .navigation {
-    width: 100dvw;
+    width: 100%;
     background-color: white;
     display: flex;
     justify-content: center;    height: 5dvh;
-    position: fixed;
+    position: sticky;
     bottom: 0;
+    font-style: 2rem;
 }
 
 .navbuttongroup {
@@ -45,8 +47,8 @@ body {
 
 
 button img {
-    width: 90%;
-    height: 90%;
+    width: 2em;
+    height: 2em;
 }
 
 .controlcenter {
@@ -82,4 +84,8 @@ button img {
     font-weight: 600;
     font-size: 0.4em;
     color: #616161;
+}
+
+.screen-content {
+    height: 92dvh;
 }
