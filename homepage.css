@@ -9,7 +9,10 @@ body {
 }
 
 .screen-content {
-    background: gray;
+    background-image: url('assets/wallpaper.jpg');
+    background-position: -170px;
+    background-size: 140%;
+    background-repeat: no-repeat;
 }
 
 .app {
@@ -26,24 +29,27 @@ body {
     width: 67%;
     border-radius: 1.22rem;
     margin-bottom: 0.5em;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.5);
 }
 
 .app span {
     font-size: 1.2em;
     color: rgb(223, 223, 223);
+    font-weight: 600;
+}
+
+.app {
+    text-decoration: none;
 }
 
 .app-content {
     padding: 40px 20px;
-    border-style: solid;
-    border-color: black;
     height: 92dvh;
     max-width: 100vw;
 }
 
 .app-row {
-    border-style: solid;
-    border-color: black;
+
     height: 10%;
     display: flex;
     flex-wrap: nowrap;
