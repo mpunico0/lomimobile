@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <script src="navbuttons.js" defer>
+    </script>
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
+</head>
+<body>
+    <div class="screen">
+        <div class="controlcenter">
+            <p id="time"></p>
+            <ul>
+            <li><img src="assets/eye.svg"></li>
+            <li><img src="assets/clock.svg"></li>
+            <li><img src="assets/dnd.svg"></li>
+            <li><img src="assets/alarm.svg"></li>
+            <li><img src="assets/wifi.svg"></li>
+            <li><img src="assets/pyramid.svg"></li>
+            <li><img src="assets/23.png"></li>
+            </ul>
+        </div>
+        <div class="screen-content">
+           <div class="gallery-content">
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+           </div>
+        </div>
+        
+        <div class="navigation">
+            <div class="navbuttongroup">
+               <button type="button"
+               ><img src="assets/square.svg"></button>
+               <button type="button"><img src="assets/circle.svg"></button>
+               <button type="button"><img src="assets/triangle.svg" id="back"></button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

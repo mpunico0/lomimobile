@@ -1,0 +1,38 @@
+body {
+    font-size: 62.5%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: black;
+}
+
+.screen-content {
+    height: 92dvh;
+}
+
+.gallery-content {
+    min-height: 100%;
+    background-color: white;
+}
+
+.date p {
+    font-size: 1rem;
+}
+
+.gallery-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+.gallery-row img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    width: 24.5%;
+    border-style: solid;
+    border-color: white;
+    border-width: 0.1em;
+}
