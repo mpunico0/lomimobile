@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="gallery.css">
     <link rel="manifest" href="manifest.json" />
     <link rel="icon" href="assets/icon.ico">
-    <script src="navbuttons.js" defer>
-    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <script src="app.js" defer>
     </script>
     <script src="sw.js" defer>
     </script>
 </head>
 <body>
+    <div id="info">
+            <p>I love you</p>
+    </div>
+
     <div class="screen">
         <div class="controlcenter">
             <p id="time"></p>
@@ -32,6 +35,11 @@
         </div>
         <div class="screen-content">
            <div class="gallery-content">
+            <div class="gallery-header">
+            <h1 id="header">Photos</h1>
+            <button type="button" id="galleryInfo" style="font-size:24px"><i class="fa fa-info-circle"></i></button>
+            
+            </div>
                 <div class="date"> 
                     <p>December 23, 2025</p>
                 <div class="gallery-row">
@@ -42,6 +50,87 @@
                     <img src="assets/1223-5.JPG">
                 </div>
                 </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+                <div class="date"> 
+                    <p>December 23, 2025</p>
+                <div class="gallery-row">
+                    <img src="assets/1223-1.JPG">
+                    <img src="assets/1223-2.JPG">
+                    <img src="assets/1223-3.JPG">
+                    <img src="assets/1223-4.jpg">
+                    <img src="assets/1223-5.JPG">
+                </div>
+                </div>
+
            </div>
         </div>
         
@@ -49,11 +138,14 @@
             <div class="navbuttongroup">
                <button type="button"
                ><img src="assets/square.svg"></button>
-               <button type="button"><img src="assets/circle.svg"></button>
-               <button type="button"><img src="assets/triangle.svg" id="back"></button>
+               <button type="button" onclick="window.location.href='index.html'"><img src="assets/circle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
             </div>
         </div>
     </div>
 </div>
+
+    <script src="navbuttons.js" defer>
+    </script>
 </body>
 </html>

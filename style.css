@@ -1,3 +1,41 @@
+html {
+    overscroll-behavior-y: none;
+} 
+
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: 220ms ease-out both slide-out;
+}
+
+::view-transition-new(root) {
+  animation: 220ms ease-in both slide-in;
+}
+
+@keyframes slide-out {
+  to {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 body {
     font-size: 62.5%;
     margin: 0;
@@ -5,12 +43,16 @@ body {
     display: flex;
     background-color: black;
     overscroll-behavior-y: none;
+    overflow: hidden;
+    font-family: "HarmonyOS Sans", sans-serif;
 }
 
 @font-face {
-    font-family: HarmonyOS Sans;
-    src: url('HarmonyOS_Sans/HarmonyOS_Sans_Regular.ttf') format('tff');
+    font-family: "HarmonyOS Sans";
+    src: url("HarmonyOS_Sans/HarmonyOS_Sans_Regular.ttf") format("truetype");
     font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 body {

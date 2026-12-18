@@ -5,12 +5,6 @@ body {
     justify-content: center;
 }
 
-@font-face {
-    font-family: HarmonyOS Sans;
-    src: url('HarmonyOS_Sans/HarmonyOS_Sans_Regular.ttf') format('tff');
-    font-weight: 400;
-}
-
 body {
     font-family: HarmonyOS Sans, -apple-system, BlinkMacSystemFont, sans-serif;;
 }
