@@ -95,3 +95,97 @@ h1 {
     display 0.5s allow-discrete,
     overlay 0.5s allow-discrete;
 }
+
+.gallery-nav {
+    display: flex;
+    opacity: 1;
+    justify-content: space-between;
+    background-color: white;
+    width: 300px;
+    position: fixed;
+    bottom: 6dvh;
+    left: 50%;
+    align-self: center;
+    border-radius: 3rem;
+    padding: 0.3rem;
+    transform: translateX(-50%);
+}
+
+.gallery-nav input {
+    opacity: 0;
+    position: absolute;
+}
+
+.button-nav {
+    color: black;
+    padding: 0.7rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    box-sizing: border-box;
+    z-index: 2;
+    width: 100px;
+    text-align: center;
+}
+
+.gallery-nav input:checked + label .button-nav {
+    background-color: rgb(172, 172, 172);
+    color: blue;
+    border-radius: 3rem;
+    ;
+}
+
+.gallery-content,
+.album-content,
+.memory-content {
+    display: none;
+    padding-bottom: 12dvh;
+    height: 100%;
+    background-color: rgb(230, 230, 230);
+    overflow-y: scroll;
+}
+
+body:has(#tab1:checked) .gallery-content,
+body:has(#tab2:checked) .album-content,
+body:has(#tab3:checked) .memory-content {
+    display: block;
+}
+
+.album-content {
+
+    align-items: center;
+}
+
+.album-content .album-row {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 90%;
+    justify-content: flex-start;
+    gap: 0.6rem;
+}
+
+.album-row .album-thumbnail {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    width: 31.5%;
+    padding-bottom: 1.4rem;
+}
+
+.album-thumbnail img {
+    aspect-ratio: 1 / 1;
+    border-radius: 0.7rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+.album-thumbnail .title {
+    padding-top: 0.2rem;
+    font-size: 1.1rem;
+}
+
+.album-thumbnail .amount {
+    color: rgb(90, 90, 90);
+    font-size: 0.9rem;
+}
