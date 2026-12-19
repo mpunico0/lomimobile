@@ -13,7 +13,8 @@ body {
     width: 100%;
     background-color: white;
     display: flex;
-    justify-content: center;    height: 5dvh;
+    justify-content: center;    
+    height: 5dvh;
     position: sticky;
     bottom: 0;
     font-style: 2rem;

@@ -9,7 +9,10 @@
     <link rel="stylesheet" href="homepage.css">
     <link rel="manifest" href="manifest.json" />
     <link rel="icon" href="assets/icon.ico">
-    
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
 </head>
 <body>
     <div class="screen">
@@ -50,16 +53,13 @@
                <button type="button"
                ><img src="assets/square.svg"></button>
                <button type="button"><img src="assets/circle.svg"></button>
-               <button type="button"><img src="assets/triangle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
             </div>
         </div>
     </div>
 
     <script src="navbuttons.js">
     </script>
-    <script src="app.js">
-    </script>
-    <script src="sw.js">
-    </script>
+    
 </body>
 </html>

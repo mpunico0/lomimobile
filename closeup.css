@@ -1,0 +1,66 @@
+.image-closeup {
+    background-color: rgb(8, 8, 8);
+    height: 92dvh;
+    min-width: 480px;
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.image {
+    height: 100%;
+    min-width: 100%;
+    scroll-margin-top: 3dvh;
+    scroll-snap-align: start;
+}
+
+.image-header {
+    background-color: rgba(36, 36, 36, 0.7);
+    display: flex;
+    position: absolute;
+    z-index: 2;
+    min-width: 480px;
+}
+
+.image-header p { 
+    color: white;
+    font-size: 1.3rem;
+    padding: 0.2rem;
+    width: 100%;
+}
+
+.image-header a {
+    padding: 0.2rem;
+    font-size: 1rem;
+}
+
+.image-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.image-container img {
+    width: 100%;
+}
+
+.image-information-bar {
+    position: absolute; 
+    bottom: 5dvh;
+    height: 7rem;
+    width: 80%;
+    margin: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 1.2rem 1.2rem 0 0;
+    color: white;
+    border: 1.5px solid transparent;
+    background-image: 
+    linear-gradient(rgba(31, 31, 31, 0.75), rgba(36, 36, 36, 0.75)),
+    linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.4) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}

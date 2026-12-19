@@ -12,23 +12,23 @@ setInterval(() =>{
     });
 }, 1)
 
+const tabContainers = document.querySelectorAll(".gallery-content, .album-content, .memory-content");
 
-document.addEventListener("DOMContentLoaded", () => {
-  const header = document.getElementById("header");
-  if (!header) return;
+tabContainers.forEach(container => {
+    const title = container.querySelector("h1");
+    const infoBtn = container.querySelector("button");
 
-  function handleScroll(e) {
-    if (e.target.scrollTop > 80) {
-      header.style.padding = "1rem";
-      header.style.fontSize = "1.25rem"; 
-    } else {
-      header.style.padding = "1.5rem";
-      header.style.fontSize = "2rem";    
-    }
-  }
-
-  document.querySelector(".screen-content")?.addEventListener("scroll", handleScroll);
-  document.querySelector(".gallery-content")?.addEventListener("scroll", handleScroll);
+    container.addEventListener("scroll", () => {
+        if (container.scrollTop > 80) {
+            title.style.padding = "0.75rem 1.5rem";
+            title.style.fontSize = "1.25rem";
+            infoBtn.style.margin = "0.4rem 1rem";
+        } else {
+            title.style.padding = "1.5rem";
+            title.style.fontSize = "2rem";
+            infoBtn.style.margin = "1rem";
+        }
+    });
 });
 
 const button = document.getElementById("galleryInfo");
