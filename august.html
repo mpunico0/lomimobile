@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
+    
+</head>
+<body>
+    <div class="screen">
+        <div class="controlcenter">
+            <p id="time"></p>
+            <ul>
+            <li><img src="assets/eye.svg"></li>
+            <li><img src="assets/clock.svg"></li>
+            <li><img src="assets/dnd.svg"></li>
+            <li><img src="assets/alarm.svg"></li>
+            <li><img src="assets/wifi.svg"></li>
+            <li><img src="assets/pyramid.svg"></li>
+            <li><img src="assets/23.png"></li>
+            </ul>
+        </div>
+        <div class="screen-content">
+           <div class="album">
+            <div class="gallery-header" style="justify-content: flex-start;">
+            <a href="gallery.html"><i class="fa fa-arrow-left" aria-hidden="true"></i></a>
+            <h1 id="header">August</h1></div>
+            <div class="date">
+                <div class="gallery-row">
+                    <a href="ag-closeup.html#1"><img src="august/1.jpg"></a>
+                    <a href="ag-closeup.html#2"><img src="august/2.jpg"></a>
+                    <a href="ag-closeup.html#3"><img src="august/3.jpg"></a>
+                    <a href="ag-closeup.html#4"><img src="august/4.jpg"></a>
+                    <a href="ag-closeup.html#5"><img src="august/5.jpg"></a>
+                    <a href="ag-closeup.html#6"><img src="august/6.jpg"></a>
+                    <a href="ag-closeup.html#7"><img src="august/7.jpg"></a>
+                    <a href="ag-closeup.html#8"><img src="august/8.jpg"></a>
+                    <a href="ag-closeup.html#9"><img src="august/9.jpg"></a>
+                    <a href="ag-closeup.html#10"><img src="august/10.png"></a>
+                    <a href="ag-closeup.html#11"><img src="august/11.jpg"></a>
+                    <a href="ag-closeup.html#12"><img src="august/12.jpg"></a>
+                    <a href="ag-closeup.html#13"><img src="august/13.jpg"></a>
+                    <a href="ag-closeup.html#14"><img src="august/14.png"></a>
+                    <a href="ag-closeup.html#15"><img src="august/15.jpg"></a>
+                    <a href="ag-closeup.html#16"><img src="august/16.jpg"></a>
+                    <a href="ag-closeup.html#17"><img src="august/17.jpg"></a>
+                    <a href="ag-closeup.html#18"><img src="august/18.jpg"></a>
+                    <a href="ag-closeup.html#19"><img src="august/19.jpg"></a>
+                    <a href="ag-closeup.html#20"><img src="august/20.jpg"></a>
+                    <a href="ag-closeup.html#21"><img src="august/21.jpg"></a>
+                    <a href="ag-closeup.html#22"><img src="august/22.jpg"></a>
+                    <a href="ag-closeup.html#23"><img src="august/23.jpg"></a>
+                </div>
+           </div>
+        </div>
+        </div> 
+        <div class="navigation">
+            <div class="navbuttongroup">
+               <button type="button"
+               ><img src="assets/square.svg"></button>
+               <button type="button" onclick="window.location.href='index.html'"><img src="assets/circle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
+            </div>
+        </div>
+    </div>
+    <script src="navbuttons.js">
+    </script>
+</body>
+</html>

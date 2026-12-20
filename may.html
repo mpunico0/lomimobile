@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
+    
+</head>
+<body>
+    <div class="screen">
+        <div class="controlcenter">
+            <p id="time"></p>
+            <ul>
+            <li><img src="assets/eye.svg"></li>
+            <li><img src="assets/clock.svg"></li>
+            <li><img src="assets/dnd.svg"></li>
+            <li><img src="assets/alarm.svg"></li>
+            <li><img src="assets/wifi.svg"></li>
+            <li><img src="assets/pyramid.svg"></li>
+            <li><img src="assets/23.png"></li>
+            </ul>
+        </div>
+        <div class="screen-content">
+           <div class="album">
+            <div class="gallery-header" style="justify-content: flex-start;">
+            <a href="gallery.html"><i class="fa fa-arrow-left" aria-hidden="true"></i></a>
+            <h1 id="header">May</h1></div>
+            <div class="date">
+                <div class="gallery-row">
+                    <a href="my-closeup.html#1"><img src="may/1.jpg"></a>
+                    <a href="my-closeup.html#2"><img src="may/2.jpg"></a>
+                    <a href="my-closeup.html#3"><img src="may/3.jpg"></a>
+                    <a href="my-closeup.html#4"><img src="may/4.jpg"></a>
+                    <a href="my-closeup.html#5"><img src="may/5.jpg"></a>
+                    <a href="my-closeup.html#6"><img src="may/6.jpg"></a>
+                    <a href="my-closeup.html#7"><img src="may/7.jpg"></a>
+                    <a href="my-closeup.html#8"><img src="may/8.jpg"></a>
+                    <a href="my-closeup.html#9"><img src="may/9.jpg"></a>
+                    <a href="my-closeup.html#10"><img src="may/10.jpg"></a>
+                    <a href="my-closeup.html#11"><img src="may/11.jpg"></a>
+                    <a href="my-closeup.html#12"><img src="may/12.jpg"></a>
+                    <a href="my-closeup.html#13"><img src="may/13.jpg"></a>
+                    <a href="my-closeup.html#14"><img src="may/14.jpg"></a>
+                    <a href="my-closeup.html#15"><img src="may/15.jpg"></a>
+                    <a href="my-closeup.html#16"><img src="may/16.jpg"></a>
+                    <a href="my-closeup.html#17"><img src="may/17.jpg"></a>
+                    <a href="my-closeup.html#18"><img src="may/18.jpg"></a>
+                    <a href="my-closeup.html#19"><img src="may/19.jpg"></a>
+                    <a href="my-closeup.html#20"><img src="may/20.jpg"></a>
+                    <a href="my-closeup.html#21"><img src="may/21.jpg"></a>
+                    <a href="my-closeup.html#22"><img src="may/22.jpg"></a>
+                    <a href="my-closeup.html#23"><img src="may/23.jpg"></a>
+                    <a href="my-closeup.html#24"><img src="may/24.jpg"></a>
+                    <a href="my-closeup.html#25"><img src="may/25.jpg"></a>
+                    <a href="my-closeup.html#26"><img src="may/26.png"></a>
+                    <a href="my-closeup.html#27"><img src="may/27.png"></a>
+                    <a href="my-closeup.html#28"><img src="may/28.png"></a>
+                    <a href="my-closeup.html#29"><img src="may/29.jpg"></a>
+                    <a href="my-closeup.html#30"><img src="may/30.jpg"></a>
+                    <a href="my-closeup.html#31"><img src="may/31.jpg"></a>
+                    <a href="my-closeup.html#32"><img src="may/32.jpg"></a>
+                    <a href="my-closeup.html#33"><img src="may/33.jpg"></a>
+                    <a href="my-closeup.html#34"><img src="may/34.jpg"></a>
+                    <a href="my-closeup.html#35"><img src="may/35.jpg"></a>
+                    <a href="my-closeup.html#36"><img src="may/36.jpg"></a>
+                    <a href="my-closeup.html#37"><img src="may/37.jpg"></a>
+                    <a href="my-closeup.html#38"><img src="may/38.jpg"></a>
+                    <a href="my-closeup.html#39"><img src="may/39.png"></a>
+                    <a href="my-closeup.html#40"><img src="may/40.png"></a>
+                    <a href="my-closeup.html#41"><img src="may/41.jpg"></a>
+                    <a href="my-closeup.html#42"><img src="may/42.jpg"></a>
+                    <a href="my-closeup.html#43"><img src="may/43.jpg"></a>
+                    <a href="my-closeup.html#44"><img src="may/44.jpg"></a>
+                    <a href="my-closeup.html#45"><img src="may/45.jpg"></a>
+                    <a href="my-closeup.html#46"><img src="may/46.jpg"></a>
+                    <a href="my-closeup.html#47"><img src="may/47.jpg"></a>
+                    <a href="my-closeup.html#48"><img src="may/48.jpg"></a>
+                    <a href="my-closeup.html#49"><img src="may/49.jpg"></a>
+                </div>
+           </div>
+        </div>
+        </div> 
+        <div class="navigation">
+            <div class="navbuttongroup">
+               <button type="button"
+               ><img src="assets/square.svg"></button>
+               <button type="button" onclick="window.location.href='index.html'"><img src="assets/circle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
+            </div>
+        </div>
+    </div>
+    <script src="navbuttons.js">
+    </script>
+</body>
+</html>

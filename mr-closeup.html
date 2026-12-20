@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="closeup.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
+<script>
+const hi = document.querySelector(".image-closeup");
+
+hi.addEventListener("click", (event) => {
+    if (event.target.closest(".image-container")) {
+        hi.classList.toggle("ui-hidden");
+    }
+});
+
+function jumpToHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const target = document.getElementById(id);
+    if (!target || !hi) return;
+
+    const prevSnap = hi.style.scrollSnapType;
+    hi.style.scrollSnapType = "none";
+    hi.scrollLeft = target.offsetLeft;
+
+    requestAnimationFrame(() => {
+        hi.scrollLeft = target.offsetLeft;
+        hi.style.scrollSnapType = prevSnap;
+    });
+}
+
+window.addEventListener("load", () => setTimeout(jumpToHash, 0));
+window.addEventListener("hashchange", jumpToHash);
+</script>
+</head>
+<body>
+    <div class="screen">
+        <div class="controlcenter">
+            <p id="time"></p>
+            <ul>
+            <li><img src="assets/eye.svg"></li>
+            <li><img src="assets/clock.svg"></li>
+            <li><img src="assets/dnd.svg"></li>
+            <li><img src="assets/alarm.svg"></li>
+            <li><img src="assets/wifi.svg"></li>
+            <li><img src="assets/pyramid.svg"></li>
+            <li><img src="assets/23.png"></li>
+            </ul>
+        </div>
+        <div class="screen-content">
+        <div class="image-closeup">
+            <div class="image" id="1">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/1.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="2">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/2.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="3">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/3.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="4">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/4.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="5">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/5.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="6">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/6.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="7">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/7.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="8">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/8.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="9">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/9.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="10">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/10.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="11">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/11.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="12">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/12.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="13">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/13.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="14">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/14.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="15">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/15.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="16">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/16.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="17">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/17.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="18">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/18.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="19">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/19.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="20">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/20.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="21">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/21.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="22">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/22.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="23">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/23.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="24">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/24.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="25">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/25.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="26">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/26.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="27">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/27.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="28">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/28.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="29">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/29.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="30">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/30.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="31">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/31.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="32">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/32.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="33">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/33.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="34">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/34.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="35">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/35.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+            <div class="image" id="36">
+            <div class="image-header">
+                <a href="march.html">Back</a>
+                <p>Mar. 1, 2026</p>
+            </div>
+            <div class="image-container">
+                <img src="march/36.jpg">
+            </div>
+            <div class="image-information-bar">
+                <p>Infoinfoinfoinfo blablablablabla</p>
+            </div>
+            </div>
+
+        </div>
+        </div>
+        <div class="navigation">
+            <div class="navbuttongroup">
+               <button type="button"
+               ><img src="assets/square.svg"></button>
+               <button type="button" onclick="window.location.href='index.html'"><img src="assets/circle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
+            </div>
+        </div>
+    </div>
+    <script src="navbuttons.js" defer>
+    </script>
+    <script>
+const closeup = document.querySelector(".image-closeup");
+
+closeup.addEventListener("click", (event) => {
+    if (event.target.closest(".image-container")) {
+        closeup.classList.toggle("ui-hidden");
+    }
+});
+</script>
+</body>
+</html>

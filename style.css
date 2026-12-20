@@ -2,6 +2,12 @@ html {
     overscroll-behavior-y: none;
 } 
 
+img {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
+
 @view-transition {
   navigation: auto;
 }
@@ -72,5 +78,6 @@ img {
 .screen {
     width: 100%;
     max-width: 480px;
-    min-height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
 }

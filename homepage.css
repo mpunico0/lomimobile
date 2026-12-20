@@ -10,7 +10,6 @@ body {
 
 .screen-content {
     background-image: url('assets/wallpaper.jpg');
-    background-position: -170px;
     background-size: 140%;
     background-repeat: no-repeat;
 }
