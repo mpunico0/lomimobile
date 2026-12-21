@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="wrapped.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="app.js" defer>
+    </script>
+    <script src="sw.js" defer>
+    </script>
+</head>
+<body>
+    <div class="screen">
+        <div class="controlcenter">
+            <p id="time"></p>
+            <ul>
+            <li><img src="assets/eye.svg"></li>
+            <li><img src="assets/clock.svg"></li>
+            <li><img src="assets/dnd.svg"></li>
+            <li><img src="assets/alarm.svg"></li>
+            <li><img src="assets/wifi.svg"></li>
+            <li><img src="assets/pyramid.svg"></li>
+            <li><img src="assets/23.png"></li>
+            </ul>
+        </div>
+        <div class="screen-content">
+           <div class="slide-container">
+                <div class="slide" id="1">
+                    <h1 class="text-box">Hello, cine!</h1>
+                    <div class="next-button">
+                    <a href="#2">Next</a>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+                <div class="slide" id="2">
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <h1 class="text-box" style="font-size: 1.75rem;">Let's revisit 2026 with lomi...</h1>
+                    <div class="next-button">
+                    <a href="#3">Next</a>
+                </div>
+                </div>
+                <div class="slide" id="3">
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <h1 class="text-box" style="font-size: 1rem;">But before that...</h1>
+                    <p class="text-box" style="font-size: 1.75rem;">What happened the last time you opened this site?</p>
+                    <div class="next-button">
+                    <a href="#4">Next</a>
+                </div>
+                </div>
+                <div class="slide" id="4">
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <div class="iframe-wrapper">
+                    <a href="https://mpunico0.github.io/francine/"><img src="assets/lomisite.png">
+                    </div></a>
+                    <p class="text-box" style="font-size: 1.75rem;">lomi site v1. Very barebones. Hopefully this one is better!</p>
+                    <div class="next-button">
+                    <a href="#5">Next</a>
+                </div>
+                </div>
+                <div class="slide" id="5">
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <h1 class="text-box";>This day in lomi history: </h1>
+                    <p class="text-box" style="font-size: 1rem;">Francine's 17th B-Day Date
+                        <br>Location: Intramuros</p>
+                    <div class="next-button">
+                    <a href="#6">Next</a>
+                </div>
+                </div>
+                
+           </div>
+
+
+            </div>
+        <div class="navigation">
+            <div class="navbuttongroup">
+               <button type="button"
+               ><img src="assets/square.svg"></button>
+               <button type="button"><img src="assets/circle.svg"></button>
+               <button type="button" id="back"><img src="assets/triangle.svg"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="navbuttons.js">
+    </script>
+    <script>
+    const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+        } else {
+            entry.target.classList.remove('is-visible');
+        }
+    });
+}, { threshold: 0.6 }); 
+
+document.querySelectorAll('.slide').forEach(slide => observer.observe(slide));</script>
+</body>
+</html>
