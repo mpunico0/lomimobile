@@ -31,7 +31,7 @@
     scroll-snap-stop: always;
 }
 
-.slide h1 {
+.slide .text-box {
     width: 90%;
     color: rgb(255, 255, 88);
     font-size: 2.5rem;
@@ -40,7 +40,7 @@
     transition: opacity 1s ease 0.8s, transform 1s ease 0.8s; 
 }
 
-.slide p {
+.slide .subtitle {
     width: 90%;
     font-weight: 600;
     color: rgb(255, 255, 88);
@@ -49,17 +49,40 @@
     transform: translateY(15px);
     transition: opacity 1s ease 2s, transform 1s ease 2s; 
     margin: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.slide.is-visible h1 {
+.slide .subtitle-2 {
+    width: 90%;
+    font-weight: 600;
+    color: rgb(255, 255, 88);
+    font-size: 2.5rem;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 1s ease 5s, transform 1s ease 2s; 
+    margin: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide.is-visible .text-box {
     opacity: 1;
     transform: translateY(0);
 }
 
-.slide.is-visible p {
+.slide.is-visible .subtitle {
     opacity: 1;
     transform: translateY(0);
 }
+
+.slide.is-visible .subtitle-2 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 
 .next-button {
     position: absolute;
@@ -113,6 +136,17 @@
     transform: translateY(0);
 }
 
+.result {
+    width: 90%;
+    font-weight: 600;
+    color: rgb(255, 255, 88);
+    font-size: 2.5rem;
+    margin: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -147,4 +181,86 @@
     width: 80%;
     aspect-ratio: 1/1;
     object-fit: cover;
+}
+
+.card-holder {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    height: 50%;
+    justify-content: flex-start;
+}
+
+.card {
+    flex: 0 0 75%;
+    border-radius: 1rem;
+    background-color: rgb(10, 4, 34);
+    box-shadow: 0 4px 20px 0 rgba(233, 230, 88, 0.5);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    height: 90%;
+    scroll-snap-align: center;
+    min-height: 0;
+    overflow: hidden;
+    margin: 0 12.5%;
+    overflow-x: scroll;
+    padding: 1rem;
+}
+
+.card h1 {
+    font-size: 2rem;
+    color: rgb(238, 238, 124);
+    margin-left: 1rem;
+    margin-right: 1.5rem;
+    margin: 0.5rem;
+}
+
+.card p {
+    margin: 0;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+    color: rgb(238, 238, 124);
+    font-size: 1rem;
+}
+
+.card img {
+    align-self: center;
+    border-radius: 1rem;
+    width: 100%;
+    height: 50%;
+}
+.option-container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+.option-container button {
+    font-size: 1.5rem;
+    padding: 0.25rem;
+    border-radius: 1.5rem;
+    margin: 0.5rem;
+    font-family: HarmonyOS Sans, -apple-system, BlinkMacSystemFont, sans-serif;;
+    background-color: black;
+    border-color: rgb(255, 255, 88);
+    border-style: solid;
+    color: white;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.option-container button:hover {
+    background-color: rgb(255, 255, 88);
+    color: black;
+}
+
+.option-container button:active {
+    background-color: rgb(255, 255, 88);
+    color: black;
 }
