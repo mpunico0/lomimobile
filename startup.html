@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lomimobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icon.ico">
+    <script src="app.js" defer></script>
+    <script src="sw.js" defer></script>
+    <style>
+        p {
+            color: white;
+            font-size: 1.5rem;
+        }
+        video {
+            position: fixed;
+            inset: 0;
+            height: 100dvh;
+            width: 100dvw;
+            object-fit: cover;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        video.is-playing {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="start-up"></div>
+    <div class="screen">
+        <p>Welcome to lomimobile</p>
+        <p>For your best experience, install this page as an app AFTER YOU CLICK OPEN. To do so click the three dots, then Add to Home Page/install</p>
+        <p>If you're ready, click the button below to open lomimobile.</p>
+        <button type="button" onclick="initialize()">OPEN</button>
+    </div>
+
+    <video id="start" playsinline onended="window.location.replace('index.html')">
+    <source src="assets/start-up.mp4" type="video/mp4">
+</video>
+
+    <script>
+        function initialize() {
+            const video = document.getElementById("start");
+            video.classList.add("is-playing");
+            video.play().catch((err) => {
+                console.error("Playback failed:", err);
+            });
+        }
+    </script>
+</body>
+</html>

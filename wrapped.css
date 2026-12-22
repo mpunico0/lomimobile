@@ -8,14 +8,18 @@
 
 .slide-container {
     width: 100%;
-    background-image: linear-gradient(rgba(22, 22, 22, 0.75), rgba(22, 22, 22, 0), rgba(22, 22, 22, 0.75)),url("assets/wrapped.gif");
     height: 100%;
-    background-repeat: no-repeat;
-    background-size: cover;
+    position: relative;
     overflow-y: scroll;
     scroll-snap-type: y mandatory;
     scroll-behavior: smooth;
     scrollbar-width: none;
+    background-image:
+        linear-gradient(135deg, rgba(13, 33, 84, 0.78), rgba(22, 68, 168, 0.48)),
+        url("may/11.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .slide {
@@ -29,6 +33,14 @@
     view-timeline-name: --slide-view;
     scroll-snap-align: start;
     scroll-snap-stop: always;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.slide .text-box,
+.slide .subtitle,
+.slide .subtitle-2 {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 }
 
 .slide .text-box {
@@ -61,7 +73,7 @@
     font-size: 2.5rem;
     opacity: 0;
     transform: translateY(15px);
-    transition: opacity 1s ease 5s, transform 1s ease 2s; 
+    transition: opacity 1s ease 3s, transform 1s ease 2s; 
     margin: 0.5rem;
     display: flex;
     align-items: center;
@@ -83,12 +95,16 @@
     transform: translateY(0);
 }
 
+.slide.is-visible .option-container {
+    opacity: 1;
+    transform: translateY(0);
+}
 
 .next-button {
     position: absolute;
     bottom: 2rem;
     left: 2rem;
-    transition: opacity 1s ease 5s, transform 1s ease 5s; 
+    transition: opacity 1s ease 3s, transform 1s ease 3s; 
     opacity: 0;
 }
 
@@ -104,16 +120,16 @@
 
 .progress-bar {
     background-color: rgb(150, 150, 150);
-    width: 90%;
-    height: 0.2rem;
+    width: 85%;
+    height: 0.3rem;
     border-radius: 2rem;
     position: absolute;
-    top: 1.25rem;
+    bottom: 4dvh;
     animation: none;
 }
 
-.slide.isvisible .progress-bar {
-    animation: progressFadeOut 0.3s ease 5.1s forwards;
+.slide.is-visible .progress-bar {
+    animation: progressFadeOut 0.3s ease 3.1s forwards;
 }
 
 .progress-bar .progress {
@@ -128,7 +144,7 @@
 }
 
 .slide.is-visible .progress {
-    animation: progress 5s linear forwards;
+    animation: progress 3s linear forwards;
 }
 
 .slide.is-visible .next-button {
@@ -240,6 +256,9 @@
     display: flex;
     flex-direction: column;
     width: 80%;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 1s ease 3s, transform 1s ease 3s; 
 }
 
 .option-container button {
@@ -263,4 +282,125 @@
 .option-container button:active {
     background-color: rgb(255, 255, 88);
     color: black;
+}
+
+
+
+.picture-section {
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.polaroid {
+    flex: 0 0 45%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.polaroid .img {
+    width: 100%;
+    overflow: hidden;
+}
+
+.polaroid .img img {
+    aspect-ratio: 1/1;
+    width: 90%;
+    object-fit: cover;
+    padding-top: 0.65rem;
+}
+
+.polaroid .description {
+    font-size: 0.7rem;
+    color: #222;
+}
+
+.final h1 {
+    font-size: 2.5rem;
+    color: rgb(255, 255, 88);
+}
+
+.final {
+    height: 100%;
+}
+
+.stats {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 70%;
+    gap: 1rem;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+.text-block {
+    flex: 0 0 45%;
+    display: block;
+    background-color: rgba(80, 80, 80, 0.445);
+    aspect-ratio: 1/1;
+    height: 45%;
+}
+
+.text-block p {
+    font-size: 1rem;
+    color: rgb(255, 255, 255);    
+}
+
+.text-block .summary {
+    font-size: 3rem;
+    font-weight: 800;
+    background: rgba(184, 184, 184, 0.548);
+    width: 100%;
+    height: 55%;
+    margin: 0 auto;
+    padding-top: 1rem;
+}
+
+.text-block p {
+    align-self: center;
+    font-size: 0.85rem;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 0.3rem;
+}
+
+.slide .list1,
+.slide .list2,
+.slide .list3,
+.slide .list4,
+.slide .list5 {
+    width: 90%;
+    font-weight: 600;
+    color: rgb(255, 255, 88);
+    font-size: 2.5rem;
+    opacity: 0;
+    transform: translateY(15px);
+    margin: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+    margin-left: 5rem;
+}
+
+.slide .list1 { transition: opacity 1s ease 2.0s, transform 1s ease 2.0s; }
+.slide .list2 { transition: opacity 1s ease 2.4s, transform 1s ease 2.2s; }
+.slide .list3 { transition: opacity 1s ease 2.8s, transform 1s ease 2.4s; }
+.slide .list4 { transition: opacity 1s ease 3.2s, transform 1s ease 2.6s; }
+.slide .list5 { transition: opacity 1s ease 3.6s, transform 1s ease 2.8s; }
+
+.slide.is-visible .list1,
+.slide.is-visible .list2,
+.slide.is-visible .list3,
+.slide.is-visible .list4,
+.slide.is-visible .list5 {
+    opacity: 1;
+    transform: translateY(0);
 }
